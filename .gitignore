@@ -1,0 +1,14 @@
+# لاگ‌ها و بکاپ‌ها (هرگز آپلود نشن)
+logs/
+backups/
+*.log
+
+# فایل‌های موقت ویندوز
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# فایل‌های ادیتور
+.vscode/
+*.swp
+*~
